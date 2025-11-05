@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalize sua compra</title>
+    <style>
+        h1 {
+            font-size: 36px;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+            margin: 20px;
+            padding: 15px;
+        }
+
+        fieldset {
+            background-color: aliceblue;
+            margin-left: 500px;
+            margin-right: 500px;
+            border-radius: 50px;
+        }
+
+        body {
+            background-image: url("fundo.jpg");
+        }
+
+        body {
+            text-align: center;
+        }
+
+        a {
+            background-color: brown;
+            padding: 10px;
+            border-radius: 10px;
+            text-decoration: none;
+            color: rgb(240, 241, 255);
+        }
+        input {
+            width: 500px;
+            border: none;
+            border-radius: 20px;
+            height: 30px;
+        }
+
+        label {
+            margin-right: 450px;
+        }
+    </style>
+    <link rel="Icon" href="chocolate.png">
+</head>
+
+<body>
+    <fieldset>
+        <h1>Finalize sua compra</h1>
+        <h3>Preencha seus dados para receber o ebook:</h3>
+        <label>Nome:</label> <br>
+        <input type="text" name="nome" placeholder="Digite seu nome:" maxlength="30px">
+        <br><br>
+        <label>E-mail:</label> <br>
+        <input type="email" name="email" placeholder="Digite seu e-mail:" maxlength="30px">
+        <br><br>
+        <label>Celular:</label> <br>
+        <input type="number" name="celular" placeholder="Digite seu WhatsApp:" maxlength="30px">
+        <br><br>
+        <input type="submit" name="enviar" value="Finalizar compra">
+        <br><br><br>
+        <h1>🎉Obrigado pela compra!</h1>
+        <h3>Agora você já pode baixar seu ebook!</h3>
+        <a href="Ebook- Receitas doces.pdf" download>✔ Baixar Ebook</a>
+        <br><br><br>
+        <label>Entre em <b>contato</b> para mais informações:</label> <br><br><br>
+        💻E-mail:
+        <a href="rayane.g.costa@aluno.senai.br">Clique aqui</a>
+        <br><br><br>
+        📞Telefone:
+        <a href="+5514988281242">Clique aqui</a>
+        <br><br><br>
+        📱WhatsApp:
+        <a href="https://wa.me/5514988281242">Clique aqui</a>
+    </fieldset>
+    <!-- Plugin VLibras -->
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+
+</body>
+
+</html>
